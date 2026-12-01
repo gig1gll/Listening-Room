@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="esp"> 
+<html lang="es"> 
 <head>
     <meta charset="UTF-8">
   <meta name="description" content="Tienda de musica y productos retro">
@@ -19,7 +19,7 @@
 <body>
 
     <!-- =================ENCABEZADO DE LA PÁGINA================= -->
-     |<header class="Listening-Room">
+     <header class="Listening-Room">
 
         <div class="container header-inicio">
             <a href="#inicio" class="logo-Listening-Room">
@@ -52,8 +52,10 @@
 
 <main>
 
+
+
     <!--======SECCIÓN DEL HERO======-->
-    <section class="intro" aria-labelledby="intro-title">
+    <section class="intro" id="inicio" aria-labelledby="intro-title">
       <p class="intro-eyebrow">BIENVENIDO A LISTENING ROOM</p>
       <h1 class="intro-title" id="intro-title">CADA DISCO<br><span>TIENE HISTORIA.</span></h1>
       <p class="intro-description">Tu espacio para descubrir y coleccionar música.</p>
@@ -62,28 +64,28 @@
      
     <!--======aquí vamos a colocar el video y dos imagenes======-->
 
-     <!-- Galería principal: un video y dos imágenes -->
+    <!-- Galería principal: un video y dos imágenes -->
     <section class="gallery" id="galeria" aria-label="Galería principal">
 
 
-      <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+         <!-- VIDEO -->
+      <article class="media-card media-card--video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
-          class="media-card media-card-video"
+          class="media-card__media"
           data-hover-video
           muted
           loop
           playsinline
           preload="metadata"
-          poster="img/hero3.mp4"
+          poster="img/hero1.jpg"
           aria-label="Video de presentación">
           <source src="img/hero3.mp4" type="video/mp4">
           Tu navegador no puede reproducir este video.
         </video>
 
 
-        <!-- Capa oscura que permite leer el texto sobre el video -->
+             <!-- Capa oscura que permite leer el texto sobre el video -->
         <div class="media-card__shade" aria-hidden="true"></div>
 
 
@@ -91,13 +93,13 @@
         <div class="media-card__content">
           <p class="media-card__number"> PRESENTACIÓN</p>
           <h2 class="media-card__title">TUS ARTISTAS<br>FAVORITOS</h2>
-          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
+          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗️</span></a>
         </div>
 
 
         <!-- Control visible en pantallas táctiles y accesible con teclado -->
         <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
-          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶</span>
+          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶️</span>
           <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
         </button>
       </article>
@@ -119,7 +121,7 @@
         <div class="media-card__content">
           <p class="media-card__number">02 / NOSOTROS</p>
           <h2 class="media-card__title">CONECTA<br>CON LA MÚSICA</h2>
-          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
+          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗️</span></a>
         </div>
       </article>
 
@@ -140,7 +142,7 @@
         <div class="media-card__content">
           <p class="media-card__number">03 / PRODUCTOS</p>
           <h2 class="media-card__title">CANCIONES QUE<br>INSPIRAN</h2>
-          <a class="media-card__link" href="#contacto">Ver productos <span aria-hidden="true">↗</span></a>
+          <a class="media-card__link" href="#contacto">Ver productos <span aria-hidden="true">↗️</span></a>
         </div>
       </article>
 
@@ -154,7 +156,7 @@
         <div class="section-heading reveal">
           <p class="eyebrow">La música que te hace viajar en el tiempo</p>
           <h2>Conoce nuestros productos</h2>
-          <p class="lead">Conoce nuevos sonidos y colleciona la música que amas.</p>
+          <p class="lead">Conoce nuevos sonidos y colecciona la música que amas.</p>
         </div>
 
         <!-- SERVICIO 1- TARJETA -->
@@ -166,7 +168,7 @@
               <h3>Producto</h3>
               <p class="price">$150 MXN</p>
               <p class="description">llevate tus tres albums favoritos por solo 150 cada jueves</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-cds1')">Ver producto</button>
             </div>
           </article>
 
@@ -177,8 +179,8 @@
               <span class="tag">RETRO</span>
               <h3>Producto</h3>
               <p class="price">$800 MXN</p>
-              <p class="description">Reproductor de cd en disponible en diferentes versiones en tienda presencial</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <p class="description">Reproductor de cd disponible en diferentes versiones en tienda presencial</p>
+              <button type="button" class="btn card" onclick="openModal('modal-reproductor')">Ver producto</button>
             </div>
           </article>
 
@@ -190,25 +192,314 @@
               <h3>Producto</h3>
               <p class="price">$50 MXN</p>
               <p class="description">Dale a un cd una segunda vida</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-cds2')">Ver producto</button>
+            </div>
+          </article>
+            
+        <!-- PRODUCTO 4- TARJETA -->
+          <article class="product-card reveal">
+            <img src="img/producto4.jpg" alt="reproductor cd original">
+            <div class="product-body">
+              <span class="tag">Favoritos</span>
+              <h3>Producto </h3>
+              <p class="price">$900 MXN</p>
+              <p class="description">Calidad de sonido</p>
+              <button type="button" class="btn card" onclick="openModal('modal-original')">Ver producto</button>
             </div>
           </article>
 
+        <!-- PRODUCTO 5- TARJETA -->
+          <article class="product-card reveal">
+            <img src="img/producto5.jpg" alt="cds">
+            <div class="product-body">
+              <span class="tag">nuevos</span>
+              <h3>Producto</h3>
+              <p class="price">$200 MXN</p>
+              <p class="description">cada pieza</p>
+              <button type="button" class="btn card" onclick="openModal('modal-cds3')">Ver producto</button>
+            </div>
+          </article>
 
+        <!-- PRODUCTO 6- TARJETA -->
+          <article class="product-card reveal">
+            <img src="img/producto6.jpg" alt="casettes">
+            <div class="product-body">
+              <span class="tag">exclusivos</span>
+              <h3>Producto</h3>
+              <p class="price">$300 MXN</p>
+              <p class="description">revive la nostalgia del pasado</p>
+              <button type="button" class="btn card" onclick="openModal('modal-casettes')">Ver producto</button>
+            </div>
+          </article>
 
           </div>
           </div>
       </section>
 
-      
+      <!--seccion de diferenciadores-->
+      <section id="about" class="unicos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>¿Por qué nosotros?</h2>
+        </div>
+
+
+        <div class="benefits-grid">
+
+        <!-- DIFERENCIADOR 1 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-icon"><i data-lucide="clapperboard"></i></div>
+            <h3>Personalized curation</h3>
+            <p>Colecciones seleccionadas según moods, emociones y estilos musicales.</p>
+          </article>
+
+        <!-- DIFERENCIADOR 2 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-icon"><i data-lucide="star"></i></div>
+            <h3>Artistic exclusivity</h3>
+            <p>Posters exclusivos, autografeados, con estética poco convencional y diseños difíciles de encontrar en tiendas comerciales.</p>
+          </article>
+
+        <!-- DIFERENCIADOR 3 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-icon"><i data-lucide="user-star"></i></div>
+            <h3>Affordable art</h3>
+            <p>El arte de la musica en un solo espacio accesible para que cualquiera pueda crear un espacio con personalidad.</p>
+          </article>
+
+        <!-- DIFERENCIADOR 4 -->
+          <article class="benefit-card reveal">
+            <div class="benefit-icon"><i data-lucide="footprints"></i></div>
+            <h3>Immersive experience</h3>
+            <p>• Identidad, historia y atmósfera en cada colección, creadas para conectar con el cliente.</p>
+          </article>
+
+          </div>
+          </div>
+          </section>
+
+  <!-- TESTIMONIOS, HISTORIAS, OPINIONES, RESEÑAS, ETC. -->
+  <section class="testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">E X P E R I E N C E</p>
+          <h2>Califícanos</h2>
+        </div>
+
+
+        <div class="testimonial-viewport">
+          <div id="testimonial-track" class="testimonial-track">
+
+
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="avatar" src="img/CLIENTE1.jpg" alt="Retrato genérico de una mujer sonriente.">
+                  <div>
+                    <p class="name">Alexa C.</p>
+                    <p class="occasion">¡Un viaje directo a los 80 y 90!</p>
+                  </div>
+                </div>
+                <p class="quote">“Es una joya. Me encanta cómo cada colección tiene su propia atmósfera y te hace sentir como si estuvieras explorando una tienda de discos de vinilo clásica, pero con toda la comodidad moderna. Súper fluida y fácil de navegar”</p>
+                <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="avatar" src="img/CLIENTE2.jpg" alt="Retrato genérico de una mujer sonriente.">
+                  <div>
+                    <p class="name">Leonardo R.</p>
+                    <p class="occasion">El equilibrio perfecto entre lo vintage y lo moderno</p>
+                  </div>
+                </div>
+                <p class="quote">“Buscaba un reproductor estilo Walkman para regalar y aquí encontré exactamente lo que quería. La estética de la página acompaña increíble a cada artículo y las descripciones te cuentan la historia detrás de cada pieza.”</p>
+                <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="avatar" src="img/CLIENTE3.jpg" alt="Retrato genérico de una mujer sonriente.">
+                  <div>
+                    <p class="name">Omar J.</p>
+                    <p class="occasion">Mi rincón favorito en internet para música retro</p>
+                  </div>
+                </div>
+                <p class="quote">“Desde los detalles visuales hasta lo rápido que carga todo, se nota el cuidado en cada sección. Es imposible entrar y no querer armar tu propia colección.”</p>
+                <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
+              </div>
+            </article>
+            </div>
+            </div>
+
+            </div>
+            </section>
+
+            <!--NOS ENCONTRAMOS EN: DIRECCIÓN, CORREO DE CONTACTO, ETC-->
+    <section id="contacto" class="contact">
+      <div class="container contact-panel reveal">
+        <div class="contact-text">
+          <p class="eyebrow">Nos puedes encontrar EBC Campus Tlalnepantla</p>
+          <h2>La música que nos conecta</h2>
+          <p class="lead">Cuéntanos qué imaginas y lo convertimos en realidad.</p>
+          <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quisiera mas informacion sobre sus productos.')">Escribir por WhatsApp</button>
+        </div>
+
+
+        <aside class="contact-info" aria-label="Datos de contacto">
+          <ul>
+            <li><i data-lucide="instagram"></i> <a href="https://www.instagram.com/gigiigll?bqrl=MTJ3MDJ0ZjZ3OXQxbA==" target="_blank" rel="noopener noreferrer">@gigiigll</a></li>
+            <li><i data-lucide="mail"></i> <a href="mailto:rg.gonzalez@ebc.edu.mx">rg.gonzalez@ebc.edu.mx</a></li>
+            <li><i data-lucide="clock-3"></i> Lunes a sábado, 10:00 a 19:00</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
 </main>
 
-<!-- footer o pie de pagina-->
- <!--pie de pagina-->
-  <footer class="site-footer">
-    <p>© <span id="current-year"></span> TU MARCA. Todos los derechos reservados.</p>
+<!--  FOOTER O PIE DE PÁGINA -->
+ <footer class="site-footer">
+    <p>©️ <span id="current-year"></span> LISTENING ROOM. Todos los derechos reservados.</p>
     <a href="#inicio">Volver arriba ↑</a>
   </footer>
+
+  <!-- MODAL PARA LOS PRODUCTOS O SERVICIOS, ETC -->
+  <div id="modal-cds1" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-cds1">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG1.jpg" alt="CDS">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-cds1')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="titulo-cds1">CDS</h2>
+        <p class="price">$150 MXN</p>
+        <p>llevate tus tres albums favoritos por solo 150 cada jueves</p>
+        <h3>cds</h3>
+        <ul>
+          <li>Revive la magia de la música</li>
+          <li>álbumes que nunca pasan de moda.</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, me gustaría información sobre la promoción de CDs')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 2 -->
+  <div id="modal-reproductor" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-reproductor">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG2.jpg" alt="reproductor cd">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-reproductor')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="titulo-reproductor">reproductor cd</h2>
+        <p class="price">$800 MXN</p>
+        <p>Reproductor de cd disponible en diferentes versiones en tienda presencial</p>
+        <h3>reproductor cd</h3>
+        <ul>
+          <li>Disfruta tus álbumes favoritos</li>
+          <li>con un toque de nostalgia y estilo.</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, estoy interesado en el reproductor CD')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 3 -->
+  <div id="modal-cds2" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-cds2">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG3.jpg" alt="CDS">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-cds2')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="titulo-cds2">CDS individuales</h2>
+        <p class="price">$50 MXN</p>
+        <p>Dale a un cd una segunda vida</p>
+        <h3>cd</h3>
+        <ul>
+          <li>Regresa a la nostalgia</li>
+          <li>canciones icónicas</li>
+          <li>melodías inolvidables</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir un CD de segunda mano')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 4 -->
+  <div id="modal-original" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-original">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG4.jpg" alt="reproductor cd original">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-original')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="titulo-original">reproductor cd original</h2>
+        <p class="price">$900 MXN</p>
+        <p>Calidad de sonido</p>
+        <h3>reproductor original con audifonos (precio extra)</h3>
+        <ul>
+          <li>Lleva tu música a todas partes</li>
+          <li>Reproductores prácticos</li>
+          <li>llenos de estilo</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir información sobre el reproductor original')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 5 -->
+  <div id="modal-cds3" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-cds3">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG5.jpg" alt="CDS">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-cds3')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="titulo-cds3">CDS NUEVOS</h2>
+        <p class="price">$200 MXN</p>
+        <p>Precio por producto</p>
+        <h3>cds</h3>
+        <ul>
+          <li>Una colección de álbumes</li>
+          <li>clásicos</li>
+          <li>te transportan a otras épocas</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, me gustaría información sobre un CD en específico')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL PARA TARJETA 6 -->
+  <div id="modal-casettes" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-casettes">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/IMG6.jpg" alt="colección de casettes">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-casettes')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="titulo-casettes">coleccion de casettes</h2>
+        <p class="price">$300 MXN</p>
+        <p>revive la nostalgia del pasado</p>
+        <h3>pocas piezas</h3>
+        <ul>
+          <li>Descubre el encanto de la música analógica</li>
+          <li>cintas llenas de recuerdos</li>
+          <li>sonidos únicos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir información sobre la colección de cassettes')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="js/script.js"></script>
 
 </body>
 </html>
